@@ -1,0 +1,14 @@
+{
+  "name": "chinar-house-store",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Chinar House — premium multi-category retail storefront template (static, no build step).",
+  "scripts": {
+    "images": "node scripts/build-images.mjs",
+    "dev": "node scripts/serve.mjs"
+  },
+  "devDependencies": {
+    "sharp": "^0.33.5"
+  }
+}
